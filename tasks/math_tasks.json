@@ -1,0 +1,42 @@
+[
+  {
+    "id": "math_001",
+    "type": "math",
+    "description": "What is 35 divided by 5?",
+    "expected_answer": "7",
+    "difficulty": "easy",
+    "category": "arithmetic"
+  },
+  {
+    "id": "math_002", 
+    "type": "math",
+    "description": "Calculate the area of a circle with radius 4 units. Use π = 3.14159.",
+    "expected_answer": "50.27 square units",
+    "difficulty": "medium",
+    "category": "geometry"
+  },
+  {
+    "id": "math_003",
+    "type": "math", 
+    "description": "Solve for x: 2x + 7 = 19",
+    "expected_answer": "x = 6",
+    "difficulty": "medium",
+    "category": "algebra"
+  },
+  {
+    "id": "math_004",
+    "type": "math",
+    "description": "A train travels 240 miles in 3 hours. What is its average speed in miles per hour?",
+    "expected_answer": "80 mph",
+    "difficulty": "easy", 
+    "category": "word_problem"
+  },
+  {
+    "id": "math_005",
+    "type": "math",
+    "description": "Find the greatest common divisor (GCD) of 48 and 18.",
+    "expected_answer": "6",
+    "difficulty": "medium",
+    "category": "number_theory"
+  }
+]

@@ -1,0 +1,353 @@
+{
+  "task": {
+    "id": "code_001",
+    "type": "coding",
+    "description": "Write a Python function to check if a number is prime.",
+    "expected_features": [
+      "function definition",
+      "edge case handling",
+      "efficient algorithm"
+    ],
+    "difficulty": "medium",
+    "category": "algorithms"
+  },
+  "final_output": {
+    "output": "def is_prime(n):\n    \"\"\"\n    Check if a number is prime using optimized algorithm.\n    Returns True if prime, False otherwise.\n    \"\"\"\n    if n < 2:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    \n    # Only check odd divisors up to sqrt(n)\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n\n# Example usage:\nprint(is_prime(17))  # True\nprint(is_prime(15))  # False",
+    "prompt_used": "Context: Prioritize performance and robustness.\n\nLessons learned from previous attempts:\n- Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance.\n\nInstructions: Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.\n\nTask: Write a Python function to check if a number is prime.\n\nPlease provide clean, well-commented code with example usage.",
+    "strategy_applied": {
+      "approach": "optimized",
+      "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+      "context": "Prioritize performance and robustness.",
+      "learned_lessons": [
+        "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+      ]
+    },
+    "execution_time": 1758607852.2805552,
+    "model": "gpt-4"
+  },
+  "final_score": 7,
+  "iterations_used": 3,
+  "improvement_trace": {
+    "attempts": [
+      {
+        "output": "35 divided by 5 is 7.",
+        "prompt_used": "Instructions: Solve the task directly and clearly.\n\nTask: What is 35 divided by 5?\n\nShow your work step by step and verify your answer.",
+        "strategy_applied": {
+          "approach": "direct",
+          "instructions": "Solve the task directly and clearly.",
+          "context": "",
+          "learned_lessons": [
+            "Avoid showing_work issues: Break down the division process or show verification through multiplication."
+          ]
+        },
+        "execution_time": 1758607850.8555717,
+        "model": "gpt-4"
+      },
+      {
+        "output": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, n):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+        "prompt_used": "Instructions: Solve the task directly and clearly.\n\nTask: Write a Python function to check if a number is prime.\n\nPlease provide clean, well-commented code with example usage.",
+        "strategy_applied": {
+          "approach": "direct",
+          "instructions": "Solve the task directly and clearly.",
+          "context": "",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "execution_time": 1758607851.6774142,
+        "model": "gpt-4"
+      },
+      {
+        "output": "def is_prime(n):\n    \"\"\"\n    Check if a number is prime using optimized algorithm.\n    Returns True if prime, False otherwise.\n    \"\"\"\n    if n < 2:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    \n    # Only check odd divisors up to sqrt(n)\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n\n# Example usage:\nprint(is_prime(17))  # True\nprint(is_prime(15))  # False",
+        "prompt_used": "Context: Prioritize performance and robustness.\n\nLessons learned from previous attempts:\n- Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance.\n\nInstructions: Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.\n\nTask: Write a Python function to check if a number is prime.\n\nPlease provide clean, well-commented code with example usage.",
+        "strategy_applied": {
+          "approach": "optimized",
+          "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+          "context": "Prioritize performance and robustness.",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "execution_time": 1758607852.2805552,
+        "model": "gpt-4"
+      },
+      {
+        "output": "def is_prime(n):\n    \"\"\"\n    Check if a number is prime using optimized algorithm.\n    Returns True if prime, False otherwise.\n    \"\"\"\n    if n < 2:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    \n    # Only check odd divisors up to sqrt(n)\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n\n# Example usage:\nprint(is_prime(17))  # True\nprint(is_prime(15))  # False",
+        "prompt_used": "Context: Prioritize performance and robustness. Previous context: Prioritize performance and robustness.\n\nLessons learned from previous attempts:\n- Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance.\n\nInstructions: Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.\n\nTask: Write a Python function to check if a number is prime.\n\nPlease provide clean, well-commented code with example usage.",
+        "strategy_applied": {
+          "approach": "optimized",
+          "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+          "context": "Prioritize performance and robustness. Previous context: Prioritize performance and robustness.",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "execution_time": 1758607852.883407,
+        "model": "gpt-4"
+      }
+    ],
+    "strategies": [
+      {
+        "approach": "step_by_step",
+        "instructions": "Break down the problem into clear, sequential steps. Show your work for each step. Always verify your arithmetic using alternative methods.",
+        "context": "Focus on methodical problem-solving with explicit steps.",
+        "learned_lessons": [
+          "Avoid showing_work issues: Break down the division process or show verification through multiplication."
+        ]
+      },
+      {
+        "approach": "optimized",
+        "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+        "context": "Prioritize performance and robustness.",
+        "learned_lessons": [
+          "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+        ]
+      },
+      {
+        "approach": "optimized",
+        "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+        "context": "Prioritize performance and robustness. Previous context: Prioritize performance and robustness.",
+        "learned_lessons": [
+          "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+        ]
+      },
+      {
+        "approach": "optimized",
+        "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+        "context": "Prioritize performance and robustness. Previous context: Prioritize performance and robustness. Previous context: Prioritize performance and robustness.",
+        "learned_lessons": [
+          "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+        ]
+      }
+    ],
+    "critiques": [
+      {
+        "success_score": 6,
+        "issues": [
+          {
+            "type": "showing_work",
+            "severity": "medium",
+            "description": "While the answer is correct, you should show your work step by step.",
+            "suggestion": "Break down the division process or show verification through multiplication."
+          }
+        ],
+        "strengths": [
+          "Response provided"
+        ],
+        "overall_assessment": "Needs improvement",
+        "meta_analysis": {
+          "strategy_effectiveness": {
+            "rating": "medium",
+            "score": 6,
+            "approach_used": "direct",
+            "recommendation": "modify"
+          },
+          "improvement_potential": {
+            "level": "low",
+            "priority_issues": 0,
+            "total_issues": 1
+          },
+          "learning_opportunities": [
+            "Important: While the answer is correct, you should show your work step by step."
+          ],
+          "confidence_level": 0.9
+        }
+      },
+      {
+        "success_score": 6,
+        "issues": [
+          {
+            "type": "efficiency",
+            "severity": "medium",
+            "description": "Algorithm is inefficient - checking all numbers up to n.",
+            "suggestion": "Only check divisors up to sqrt(n) for better performance."
+          }
+        ],
+        "strengths": [
+          "Proper function definition",
+          "Includes documentation",
+          "Provides example usage",
+          "Handles conditional logic"
+        ],
+        "overall_assessment": "Needs improvement",
+        "meta_analysis": {
+          "strategy_effectiveness": {
+            "rating": "medium",
+            "score": 6,
+            "approach_used": "direct",
+            "recommendation": "modify"
+          },
+          "improvement_potential": {
+            "level": "low",
+            "priority_issues": 0,
+            "total_issues": 1
+          },
+          "learning_opportunities": [
+            "Important: Algorithm is inefficient - checking all numbers up to n."
+          ],
+          "confidence_level": 0.9
+        }
+      },
+      {
+        "success_score": 7,
+        "issues": [],
+        "strengths": [
+          "Proper function definition",
+          "Includes documentation",
+          "Provides example usage",
+          "Handles conditional logic"
+        ],
+        "overall_assessment": "Good",
+        "meta_analysis": {
+          "strategy_effectiveness": {
+            "rating": "medium",
+            "score": 7,
+            "approach_used": "optimized",
+            "recommendation": "modify"
+          },
+          "improvement_potential": {
+            "level": "low",
+            "priority_issues": 0,
+            "total_issues": 0
+          },
+          "learning_opportunities": [],
+          "confidence_level": 0.9
+        }
+      },
+      {
+        "success_score": 7,
+        "issues": [],
+        "strengths": [
+          "Proper function definition",
+          "Includes documentation",
+          "Provides example usage",
+          "Handles conditional logic"
+        ],
+        "overall_assessment": "Good",
+        "meta_analysis": {
+          "strategy_effectiveness": {
+            "rating": "medium",
+            "score": 7,
+            "approach_used": "optimized",
+            "recommendation": "modify"
+          },
+          "improvement_potential": {
+            "level": "low",
+            "priority_issues": 0,
+            "total_issues": 0
+          },
+          "learning_opportunities": [],
+          "confidence_level": 0.9
+        }
+      }
+    ],
+    "improvements": [
+      {
+        "improvement_strategy": "step_by_step",
+        "updated_strategy": {
+          "approach": "step_by_step",
+          "instructions": "Break down the problem into clear, sequential steps. Show your work for each step. Always verify your arithmetic using alternative methods.",
+          "context": "Focus on methodical problem-solving with explicit steps.",
+          "learned_lessons": [
+            "Avoid showing_work issues: Break down the division process or show verification through multiplication."
+          ]
+        },
+        "action_items": [
+          "Break down the problem into smaller, manageable steps",
+          "Show work for each step explicitly",
+          "Important: Break down the division process or show verification through multiplication."
+        ],
+        "confidence": {
+          "score": 0.9,
+          "level": "high",
+          "factors": {
+            "issue_severity": 0,
+            "total_issues": 1,
+            "strategy_change": true
+          }
+        },
+        "rationale": "Identified 1 issues. Breaking down the problem systematically should improve clarity and accuracy Switching from 'direct' to 'step_by_step' approach."
+      },
+      {
+        "improvement_strategy": "optimized",
+        "updated_strategy": {
+          "approach": "optimized",
+          "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+          "context": "Prioritize performance and robustness.",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "action_items": [
+          "Consider algorithmic efficiency improvements",
+          "Add proper error handling for edge cases",
+          "Include comprehensive documentation",
+          "Important: Only check divisors up to sqrt(n) for better performance."
+        ],
+        "confidence": {
+          "score": 0.9,
+          "level": "high",
+          "factors": {
+            "issue_severity": 0,
+            "total_issues": 1,
+            "strategy_change": true
+          }
+        },
+        "rationale": "Identified 1 issues. Focusing on optimization will improve efficiency and robustness Switching from 'direct' to 'optimized' approach."
+      },
+      {
+        "improvement_strategy": "optimized",
+        "updated_strategy": {
+          "approach": "optimized",
+          "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+          "context": "Prioritize performance and robustness. Previous context: Prioritize performance and robustness.",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "action_items": [
+          "Consider algorithmic efficiency improvements",
+          "Add proper error handling for edge cases",
+          "Include comprehensive documentation"
+        ],
+        "confidence": {
+          "score": 0.7000000000000001,
+          "level": "high",
+          "factors": {
+            "issue_severity": 0,
+            "total_issues": 0,
+            "strategy_change": false
+          }
+        },
+        "rationale": "Identified 0 issues. Focusing on optimization will improve efficiency and robustness Refining the 'optimized' approach with lessons learned."
+      },
+      {
+        "improvement_strategy": "optimized",
+        "updated_strategy": {
+          "approach": "optimized",
+          "instructions": "Focus on creating an efficient, optimized solution with proper error handling. Include proper error handling and documentation.",
+          "context": "Prioritize performance and robustness. Previous context: Prioritize performance and robustness. Previous context: Prioritize performance and robustness.",
+          "learned_lessons": [
+            "Avoid efficiency issues: Only check divisors up to sqrt(n) for better performance."
+          ]
+        },
+        "action_items": [
+          "Consider algorithmic efficiency improvements",
+          "Add proper error handling for edge cases",
+          "Include comprehensive documentation"
+        ],
+        "confidence": {
+          "score": 0.7000000000000001,
+          "level": "high",
+          "factors": {
+            "issue_severity": 0,
+            "total_issues": 0,
+            "strategy_change": false
+          }
+        },
+        "rationale": "Identified 0 issues. Focusing on optimization will improve efficiency and robustness Refining the 'optimized' approach with lessons learned."
+      }
+    ]
+  },
+  "timestamp": "2025-09-23T11:40:53.390924"
+}

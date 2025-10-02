@@ -1,0 +1,42 @@
+[
+  {
+    "id": "code_001",
+    "type": "coding",
+    "description": "Write a Python function to check if a number is prime.",
+    "expected_features": ["function definition", "edge case handling", "efficient algorithm"],
+    "difficulty": "medium",
+    "category": "algorithms"
+  },
+  {
+    "id": "code_002",
+    "type": "coding", 
+    "description": "Create a function that returns the factorial of a given number.",
+    "expected_features": ["function definition", "recursive or iterative approach", "error handling"],
+    "difficulty": "easy",
+    "category": "mathematics"
+  },
+  {
+    "id": "code_003",
+    "type": "coding",
+    "description": "Write a function to reverse a string without using built-in reverse methods.",
+    "expected_features": ["function definition", "manual reversal logic", "example usage"],
+    "difficulty": "easy",
+    "category": "string_manipulation"
+  },
+  {
+    "id": "code_004",
+    "type": "coding",
+    "description": "Implement a binary search algorithm to find an element in a sorted array.",
+    "expected_features": ["function definition", "binary search logic", "return index or -1"],
+    "difficulty": "medium",
+    "category": "search_algorithms"
+  },
+  {
+    "id": "code_005",
+    "type": "coding",
+    "description": "Create a class to represent a simple bank account with deposit, withdraw, and balance methods.",
+    "expected_features": ["class definition", "encapsulation", "error handling for insufficient funds"],
+    "difficulty": "medium", 
+    "category": "object_oriented"
+  }
+]
